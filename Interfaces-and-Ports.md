@@ -32,11 +32,11 @@ I2C is connected to:
 SPI  is used for the following devices:
 
  - **LoRa** E22-900MM225
-	 - Chip Select uses GPIO 14
+	 - Chip Select - GPIO 14
 
  - **IMU** MEMS LSM6DSL
-	 - Chip Select uses GPIO 21
-	 - /INT IMU uses GPIO 0
+	 - Chip Select - GPIO 21
+	 - /INT IMU - GPIO 0
 
 ## UART
 
