@@ -32,5 +32,5 @@ LoRa
 # Other
 * [Elliot](https://www.alliot.co.uk/services/lorawan-network-servers/)
 * [Option](https://www.option.com/)
-* 
+* [Robustel Integrated or Hosted](https://m2m.dk/wp-content/uploads/2021/01/LoRaWAN-Network-Server-%E2%80%93-Integrated-or-Cloud-hosted.pdf)
 
