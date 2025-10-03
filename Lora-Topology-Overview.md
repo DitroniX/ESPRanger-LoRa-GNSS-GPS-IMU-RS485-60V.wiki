@@ -1,9 +1,36 @@
 ![Lora Topology Overview](https://github.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/blob/main/Datasheets%20and%20Information/DitroniX.net%20Lora%20Topology%20Overview.png)
 
-# Useful Links
+# Which Lora / LoRaWAN Network?
 
-[TTN](https://www.thethingsnetwork.org/)
+With the main cloud based networks seem to be TTN and Helium, then looking at the technical, coverage and seemingly more mature option, TTN is the route I have taken.
 
-[TTN Coverage](https://ttnmapper.org/heatmap/)
+Based on the Semtech LoRa platform being the underlying main wireless technology and devices, this too appears to be the most adopted route for the transceiver hardware.
 
-[Helium Coverage](https://helium.coveragemap.net/heatmap/)
+LoRa
+* [LoRa Alliance](https://lora-alliance.org/)
+
+**LoRa** technology was originally designed to send small packets of metering data, for instance the oil tank levels, or remote farm monitoring.
+
+**Meshtastic** provides a way to connect nodes and propagate messages across an off-gride network.
+
+**ChirpStack** is an open-source LoRaWAN Network Server, providing a private network. or an integrated network with the wider LoRaWAN such as TTN.
+
+# Main Cloud based networks
+
+**TTN**
+* [TTN](https://www.thethingsnetwork.org/) (The Things Network)
+* [TTN Coverage](https://ttnmapper.org/heatmap/)
+
+**Helium**
+* [Helium IoT Network](https://www.helium.com/iot)
+* [Helium Coverage](https://helium.coveragemap.net/heatmap/)
+
+# Open Source
+* [ChirpStack](https://www.chirpstack.io/) (Open-source LoRaWAN)
+* [Meshtastic ](https://meshtastic.org/) (Open source, off-grid, decentralized, mesh network)
+
+# Other
+* [Elliot](https://www.alliot.co.uk/services/lorawan-network-servers/)
+* [Option](https://www.option.com/)
+* 
+
