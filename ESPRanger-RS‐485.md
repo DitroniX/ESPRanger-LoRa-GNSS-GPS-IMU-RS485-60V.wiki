@@ -33,6 +33,10 @@ _Example config code for this could be:_
 
 > Serial1.begin(9600, SERIAL_8N1, RXLP, TXLP); 
 
+# RS-485 Select
+
+SPIO 15 is used to configure the UART Multiplexer
+
 ## RS-485 Interface
 
 The **ESPRanger** features a two-pin header.   This includes the standard RS-485 A and B terminals.
