@@ -1,32 +1,3 @@
-[Skip to content](https://github.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/wiki/ESPRanger-RS%E2%80%90485/_edit#start-of-content)
-
-## Navigation Menu
-
-[](https://github.com/)
-
-[DitroniX](https://github.com/DitroniX)[ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V](https://github.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V)
-
-Type  /  to search
-
-[](https://github.com/notifications)
-
--   [Code](https://github.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V)
--   [Issues](https://github.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/issues)
--   [Pull requests](https://github.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/pulls)
--   [Discussions](https://github.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/discussions)
--   [Actions](https://github.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/actions)
--   [Projects](https://github.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/projects)
--   [Wiki](https://github.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/wiki)
--   [Security](https://github.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/security)
--   [Insights](https://github.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/pulse)
--   [Settings](https://github.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/settings)
-
-# Editing ESPRanger RS‐485
-
-WritePreview
-
-Edit mode:  AsciiDoc  Creole  Markdown  MediaWiki  Org-mode  Pod  RDoc  Textile  reStructuredText
-
 ## [RS-485](https://github.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/wiki/What-is-RS%E2%80%90485)  Controller
 
 [](https://github.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/wiki/ESPRanger-RS%E2%80%90485/_edit#rs-485-controller)
