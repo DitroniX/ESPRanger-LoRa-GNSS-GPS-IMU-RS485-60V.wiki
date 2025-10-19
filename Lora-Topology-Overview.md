@@ -15,7 +15,7 @@ LoRa
 
 **ChirpStack** is an open-source LoRaWAN Network Server, providing a private network. or an integrated network with the wider LoRaWAN such as TTN.
 
-# Example of Cloud based networks
+# Example of Cloud and Non-Cloud based networks
 
 **TTN**
 * [TTN](https://www.thethingsnetwork.org/) (The Things Network)
