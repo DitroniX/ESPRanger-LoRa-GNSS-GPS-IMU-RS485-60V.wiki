@@ -15,7 +15,7 @@ LoRa
 
 **ChirpStack** is an open-source LoRaWAN Network Server, providing a private network. or an integrated network with the wider LoRaWAN such as TTN.
 
-# Main Cloud based networks
+# Example of Cloud based networks
 
 **TTN**
 * [TTN](https://www.thethingsnetwork.org/) (The Things Network)
@@ -24,6 +24,18 @@ LoRa
 **Helium**
 * [Helium IoT Network](https://www.helium.com/iot)
 * [Helium Coverage](https://helium.coveragemap.net/heatmap/)
+
+**ThingsIX**
+* [ThingsIX](https://x.com/things_ix?lang=en)
+* [ThingsIX Coverage](https://thingsix.coveragemap.net/heatmap/)
+
+**SkyNet**
+* [SkyNet](https://www.skynetiot.io/)
+* [SkyNet Coverage](https://www.skynetiot.io/en/coverage)
+
+**Meshtastic**
+* [Meshtastic](https://meshtastic.org/)
+* [Meshtastic Coverage](https://meshmap.net/) 
 
 # Open Source
 * [ChirpStack](https://www.chirpstack.io/) (Open-source LoRaWAN)
