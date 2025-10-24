@@ -1,5 +1,11 @@
 # FAQ - Questions and Answers
 
+## What voltage does the ESPRanger operate from?
+
+The ESPRanger operates from 5V via either USB Type C, or 5 to 60V DC via the external DC input.
+
+Both can be powered up at the same time, for example when you have the computer plugged into a Type C and power the board externally from a higher voltage.
+
 ## What is the Maximum DC Voltage the ESPRanger can run from?
 
 The SMPS (Switch Mode Power Supply), is rated at a absolutely maximum of 80V.  
@@ -59,7 +65,7 @@ The SPI interface uses MOSI, MISI, SCLK, and a separate Chip Select per device.
 
 The ESPRanger uses TWO Chip Selects which are /CE0 and /CS1.  These are GPIO14 (CS_LoRa) and GPIO21 (CS_MEMS)
 
-## Is the RS-485 ESD and Transient Voltage Protected
+## Is the RS-485 ESD and Transient Voltage Protected?
 
 The [RS-485 interface UART](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/wiki/ESPuno-Pi-Zero-RS%E2%80%90485) is protected up to ± 20 kV.
 
