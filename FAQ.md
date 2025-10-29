@@ -94,4 +94,10 @@ Currently No.
 * Included TMP102 Digital Temperature
 * High Voltage DC Power 5-60V
 
+## The GPS Antennas Feature RHCP, What is this?
 
+All antennas have an electromagnetic polarization, which is the formation of the RF signals.   This is normally horizontal (like TV Antennas) or vertical (like Collinears).  GNSS or GPS uses circular polarization.
+
+Circularly polarized electromagnetic waves are only one type of spin, either right- or left-hand, this providing equal amplitude and phases synchronized to give oscillation in a plane.
+
+GNSS or GPS uses RHCP, or Right-Hand Circular Polarization as this helps reduce signal interference from reflections.
