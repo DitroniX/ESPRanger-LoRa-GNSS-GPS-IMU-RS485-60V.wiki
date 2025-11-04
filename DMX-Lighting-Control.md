@@ -1,5 +1,7 @@
 The **ESPRanger** features a RS485 Interface which allows it to be used as a DMX, or DMX512, Lighting Controller or Analyser/monitor.
 
+[ESPRanger LoRa DMX Controller](https://www.youtube.com/shorts/09PyMsuPtvU)
+
 ## What is DMX?
 
 DMX is an acronym for Digital Multiplex.  This is a communications protocol used in the lighting industry, ranging from small home lighting, through to large lighting rigs as used for concerts and stages.
