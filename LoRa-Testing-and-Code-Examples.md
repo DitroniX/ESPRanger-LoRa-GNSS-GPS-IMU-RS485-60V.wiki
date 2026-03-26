@@ -4,12 +4,17 @@ Typically these are basic examples of getting the LoRa E22-900MM22S talking to t
 
 Fast SPI communications is used, rather than slower UART control.
 
+## LoRa Enable:
+
+Remember to put the LoRa Enable jumper on, or no LoRa code will work.   
+
+This jumper adds 3V3 supply to the E22-900MM22S.
+
 ## Important:
 
-Remember to put the LoRa Enable jumper on, or no LoRa code will work.   This jumper adds 3V3 supply to the E22-900MM22S.
-
 More importantly, you MUST ENSURE AN ANTENNA, OR RF LOAD, IS CONNECTED TO THE LORA MODULE - BEFORE TX
-Failure to do so, may damage the LoRa Transmitter PA and invalidate all warranty.
+
+**Failure to do so, may damage the LoRa Transmitter PA and invalidate all warranty.**
 
 ## Point to Point Test
 
