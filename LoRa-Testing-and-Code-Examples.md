@@ -23,19 +23,28 @@ Simply flash the same code to two, or more devices, and by pressing the USER but
 ### Example Serial Monitor Output
 
     [SX1262] Initializing ... [SX1262] Initializing ... Initialise Success!
+    
     Ready!
     
     ESPRanger - LoRa Point-to-Point Messaging
+    
     Press USER Button to send Message
     
+    Received:  RSSI: -30.00 dBm   SNR: 11.00 dB	 Msg: Hello from ESPKnack 408278CC  #2
+    
+    Received:  RSSI: -29.00 dBm   SNR: 11.00 dB	 Msg: Hello from ESPKnack 408278CC  #3
+    
+    Received:  RSSI: -40.00 dBm   SNR: 10.75 dB	 Msg: Hello from AQIL 4087F30C  #0  #3
+    
     Button Pressed	Sending: Hello from ESPRanger #0
+    
     Button Pressed	Sending: Hello from ESPRanger #1
-    Button Pressed	Sending: Hello from ESPRanger #2
-    Received:  RSSI: -36.00 dBm   SNR: 12.00 dB	 Msg: Hello from ESPRanger #0
-    Received:  RSSI: -36.00 dBm   SNR: 12.50 dB	 Msg: Hello from ESPRanger #1
-    Received:  RSSI: -37.00 dBm   SNR: 12.50 dB	 Msg: Hello from ESPRanger #2
-    Button Pressed	Sending: Hello from ESPRanger #3
-    Button Pressed	Sending: Hello from ESPRanger #4
-    Received:  RSSI: -35.00 dBm   SNR: 12.50 dB	 Msg: Hello from ESPRanger #3
-    Received:  RSSI: -33.00 dBm   SNR: 12.50 dB	 Msg: Hello from ESPRanger #4
-    Received:  RSSI: -33.00 dBm   SNR: 12.25 dB	 Msg: Hello from ESPRanger #5
+    
+    Received:  RSSI: -30.00 dBm   SNR: 10.75 dB	 Msg: Hello from ESPKnack 408278CC  #4
+    
+    Received:  RSSI: -39.00 dBm   SNR: 10.75 dB	 Msg: Hello from AQIL 4087F30C  #2  #4
+    
+    Received:  RSSI: -30.00 dBm   SNR: 11.00 dB	 Msg: Hello from ESPKnack 408278CC  #5
+    
+    Received:  RSSI: -30.00 dBm   SNR: 10.50 dB	 Msg: Hello from ESPKnack 408278CC  #6
+      
