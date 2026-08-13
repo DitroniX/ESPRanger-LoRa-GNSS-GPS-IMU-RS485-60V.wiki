@@ -2,7 +2,7 @@
 
 ## Are there any available IOs on ESPRanger board?
 
-The ESPRanger is really compact and unfortunately, little opportunity for GPIOs, that said, where needed, GPIO expanders could, and have been used
+The ESPRanger is really compact and unfortunately, little opportunity for GPIOs, that said, where needed, GPIO expanders could, and have been used via the I2C header.
 
 **Further details can be found** [**here**](https://github.com/DitroniX/DitroniX/discussions/12)
 
