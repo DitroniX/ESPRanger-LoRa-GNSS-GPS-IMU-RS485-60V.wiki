@@ -1,5 +1,12 @@
 # FAQ - Questions and Answers
 
+## Are there any available IOs on ESPRanger board?
+
+The ESPRanger is really compact and unfortunately, little opportunity for GPIOs, that said, where needed, GPIO expanders could, and have been used
+
+**Further details can be found** [**here**](https://github.com/DitroniX/DitroniX/discussions/12)
+
+
 ## What voltage does the ESPRanger operate from?
 
 The ESPRanger operates from 5V via either USB Type C, or 5 to 60V DC via the external DC input.
