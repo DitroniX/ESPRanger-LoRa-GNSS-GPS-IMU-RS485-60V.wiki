@@ -8,7 +8,7 @@ The Arduino IDE does not auto detect the connected board but easily allows you t
 
 ### COM Serial Port Monitor
 
-_NB. A super Windows utility can be found [here](https://github.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/wiki/COM-Serial-Port-Monitor), which will automatically monitor the com serial port(s) and display any changes._
+_NB. A super Windows utility can be found [here](https://ditronix.github.io/projects/espranger/COM-Serial-Port-Monitor.html), which will automatically monitor the com serial port(s) and display any changes._
 
 ### Powering the Board
 

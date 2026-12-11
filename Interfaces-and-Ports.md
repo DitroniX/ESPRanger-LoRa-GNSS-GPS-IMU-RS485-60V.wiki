@@ -2,7 +2,7 @@
 
 The **ESPRanger** uses a mix of I2C, SPI and UART for interfacing to the related devices.
 
-[Pin Matrix](https://github.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/wiki/Pin-Matrix)
+[Pin Matrix](https://ditronix.github.io/projects/espranger/Pin-Matrix.html)
 
 ## I2C
 

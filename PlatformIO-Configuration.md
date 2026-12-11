@@ -42,4 +42,4 @@ Once the PlatformIO has installed and updated, you can revert to the below:
 
 ### COM Serial Port Monitor
 
-_NB. A super Windows utility can be found [here](https://github.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/wiki/COM-Serial-Port-Monitor), which will automatically monitor the com serial port(s) and display any changes._
+_NB. A super Windows utility can be found [here](https://ditronix.github.io/projects/espranger/COM-Serial-Port-Monitor.html), which will automatically monitor the com serial port(s) and display any changes._

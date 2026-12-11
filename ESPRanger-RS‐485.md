@@ -1,4 +1,4 @@
-## [RS-485](https://github.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/wiki/What-is-RS%E2%80%90485)  Controller
+## [RS-485](https://ditronix.github.io/projects/espranger/What-is-RS%E2%80%90485.html)  Controller
 
 [](https://github.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/wiki/ESPRanger-RS%E2%80%90485/_edit#rs-485-controller)
 
