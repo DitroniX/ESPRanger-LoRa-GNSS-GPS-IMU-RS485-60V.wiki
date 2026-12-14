@@ -4,11 +4,13 @@
 
 ## Latest updates
 
+- **14 December 2026 · Wiki pages reorganised.** On the Docs site, Wiki Home comes first and the other guides are listed alphabetically. Project updates now have their own page.
+
 -   26-01-05 - Both variants of ESPRanger, now in stock.
 
--   26-01-03 - ESPRanger boards have now shipped to fulfill all Kickstarter Pledges.  Many thanks to all.
-
 ## Repository update history
+
+-   26-01-03 - ESPRanger boards have now shipped to fulfill all Kickstarter Pledges.  Many thanks to all.
 
 -   26-01-02 - ESPRanger boards have arrived in stock!.  These are being tested, kitted up and in the process of shipping of Kickstarter orders from today.
 
