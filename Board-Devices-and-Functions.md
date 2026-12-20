@@ -1,5 +1,17 @@
 # Board devices and functions
 
+<!-- board-diagram:start -->
+## Graphical board overview
+
+[Board devices and interfaces diagram](https://github.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/wiki/Board-Devices-and-Interfaces-Diagram) · [Board devices and functions](https://github.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/wiki/Board-Devices-and-Functions)
+
+<a href="https://github.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/blob/main/Datasheets%20and%20Information/Diagrams/espranger-Board-Devices-and-Interfaces-1.2512.104-r2.pdf" target="_blank" rel="noopener noreferrer">Printable PDF — ESPRanger — A3 landscape</a>
+
+<a href="https://raw.githubusercontent.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/main/Datasheets%20and%20Information/Diagrams/espranger-Board-Devices-and-Interfaces-1.2512.104-r2.png" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/main/Datasheets%20and%20Information/Diagrams/espranger-Board-Devices-and-Interfaces-1.2512.104-r2.png" alt="ESPRanger board devices and interfaces diagram" /></a>
+
+Click a diagram to open the full-size image in a new tab. The diagram page also provides vector artwork and the schematic-to-diagram coverage detail.
+<!-- board-diagram:end -->
+
 This is the canonical device reference for **ESPRanger**. It explains what the main devices do and how firmware communicates with them. Code READMEs link here rather than maintaining another copy of the inventory.
 
 ## Hardware source and revision
@@ -16,7 +28,7 @@ The fitted components, selected jumpers, and board revision determine the availa
 | SX1262 radio module | Provides the LoRa radio interface. LoRaWAN requires the corresponding firmware stack and network settings. | SPI plus reset, busy, and interrupt signals; module-specific radio configuration |
 | ATGM336H GNSS module | Provides position and navigation data through the selected GNSS connection. | UART navigation stream; parser and module commands selected by the application |
 | LSM6DSL IMU | Measures acceleration and angular rate, with interrupt signals available to the MCU. | I2C; LSM6DSL-specific driver or register access |
-| LTA2024 ADC | Provides the auxiliary 12-bit analogue measurement interface shown in this schematic. | I2C; use the actual ADC register protocol and driver supported by the project |
+| TLA2024 ADC | Provides the auxiliary 12-bit analogue measurement interface shown in this schematic. | I2C; use the actual ADC register protocol and driver supported by the project |
 | TMP102 | Measures temperature at the PCB sensor location and provides an alert output. | I2C; TMP102 driver or register access |
 | 24C64-family EEPROM | Stores application parameters or other persistent data. | I2C with a 16-bit memory address; EEPROM driver or register transactions |
 | RS-485 transceiver | Connects the MCU serial interface to the differential RS-485 bus. Modbus and DMX are application protocols, not functions implemented by the transceiver alone. | UART plus transmit/receive direction GPIO; protocol code when required |
