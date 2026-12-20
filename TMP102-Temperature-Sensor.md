@@ -25,7 +25,6 @@ The /Alert output, from the TMP102 Pin 3, is connected to Test Point.  This is p
 
 This outputs primary function is an Active LOW Output upon a preset temperature Alert.
 
+## Related board reference
 
-
-
-
+[Board devices and functions](https://github.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/wiki/Board-Devices-and-Functions) connects the devices with their purpose, interfaces, and firmware references.
