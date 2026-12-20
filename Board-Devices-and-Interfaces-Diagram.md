@@ -40,7 +40,7 @@ Every packaged part in the reviewed schematic is accounted for below. Named devi
 | C40 | 100n 10V | 1 | Supporting circuitry and interconnect |
 | C42 | 22u 10V | 1 | Supporting circuitry and interconnect |
 | C45 | 100n 10V | 1 | Supporting circuitry and interconnect |
-| U7 | P24C64C | 1 | I²C devices |
+| U7 | P24C64C | 1 | Serial interfaces and programming |
 | C18 | 100n 10V | 1 | Supporting circuitry and interconnect |
 | U3 | ESP32-C6 U.FL | 1 | Controller and host |
 | U13 | SSP9481 | 1 | Supply and power distribution |
