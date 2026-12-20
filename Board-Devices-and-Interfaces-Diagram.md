@@ -6,9 +6,9 @@ Graphical device, interface, and power overviews for the board revisions below. 
 
 ## ESPRanger — 1.2512.104
 
-<a href="https://github.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/blob/main/Datasheets%20and%20Information/Diagrams/espranger-Board-Devices-and-Interfaces-1.2512.104-r2.pdf" target="_blank" rel="noopener noreferrer">Printable PDF — ESPRanger — A3 landscape</a> · <a href="https://raw.githubusercontent.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/main/Datasheets%20and%20Information/Diagrams/espranger-Board-Devices-and-Interfaces-1.2512.104-r2.svg" target="_blank" rel="noopener noreferrer">Vector SVG</a>
+<a href="https://github.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/blob/main/Datasheets%20and%20Information/Diagrams/espranger-Board-Devices-and-Interfaces-1.2512.104-r3.pdf" target="_blank" rel="noopener noreferrer">Printable PDF — ESPRanger — A3 landscape</a> · <a href="https://raw.githubusercontent.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/main/Datasheets%20and%20Information/Diagrams/espranger-Board-Devices-and-Interfaces-1.2512.104-r3.svg" target="_blank" rel="noopener noreferrer">Vector SVG</a>
 
-<a href="https://raw.githubusercontent.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/main/Datasheets%20and%20Information/Diagrams/espranger-Board-Devices-and-Interfaces-1.2512.104-r2.png" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/main/Datasheets%20and%20Information/Diagrams/espranger-Board-Devices-and-Interfaces-1.2512.104-r2.png" alt="ESPRanger board devices and interfaces diagram" /></a>
+<a href="https://raw.githubusercontent.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/main/Datasheets%20and%20Information/Diagrams/espranger-Board-Devices-and-Interfaces-1.2512.104-r3.png" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/main/Datasheets%20and%20Information/Diagrams/espranger-Board-Devices-and-Interfaces-1.2512.104-r3.png" alt="ESPRanger board devices and interfaces diagram" /></a>
 
 **Click the image to open it full size in a new tab.** The PDF is one A3 landscape page with 8 mm print margins; scale it to the paper size selected in your print dialog.
 
@@ -23,7 +23,7 @@ Schematic source: **ESPRanger ESP32-C6 Production 1.2512.104.sch**, 1 sheet. The
 
 Every packaged part in the reviewed schematic is accounted for below. Named devices appear on the diagram; resistors, capacitors, protection devices, connectors, and test points may be grouped in a functional block or supporting-circuit detail. Drawing frames and supply symbols are not physical devices.
 
-[Download coverage CSV](https://raw.githubusercontent.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/main/Datasheets%20and%20Information/Diagrams/espranger-Board-Devices-and-Interfaces-1.2512.104-r2-coverage.csv) · [Coverage JSON and source fingerprint](https://raw.githubusercontent.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/main/Datasheets%20and%20Information/Diagrams/espranger-Board-Devices-and-Interfaces-1.2512.104-r2-coverage.json)
+[Download coverage CSV](https://raw.githubusercontent.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/main/Datasheets%20and%20Information/Diagrams/espranger-Board-Devices-and-Interfaces-1.2512.104-r3-coverage.csv) · [Coverage JSON and source fingerprint](https://raw.githubusercontent.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/main/Datasheets%20and%20Information/Diagrams/espranger-Board-Devices-and-Interfaces-1.2512.104-r3-coverage.json)
 
 | Reference | Device / value | Schematic sheet | Diagram block or associated detail |
 | --- | --- | --- | --- |
