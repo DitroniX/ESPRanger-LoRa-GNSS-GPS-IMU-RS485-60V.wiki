@@ -38,14 +38,14 @@ The fitted components, selected jumpers, and board revision determine the availa
 
 ## Interface and component references
 
-- [ESPRanger RS‐485](https://github.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/wiki/ESPRanger-RS%E2%80%90485)
+- [ESPRanger RS-485](https://github.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/wiki/ESPRanger-RS-485)
 - [Firmware Development Drivers Framework](https://github.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/wiki/Firmware-Development-Drivers-Framework)
 - [GPIO Configuration](https://github.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/wiki/GPIO-Configuration)
 - [GPIO Pin Matrix](https://github.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/wiki/GPIO-Pin-Matrix)
 - [Pin Matrix](https://github.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/wiki/Pin-Matrix)
 - [Schematics](https://github.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/wiki/Schematics)
 - [TMP102 Temperature Sensor](https://github.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/wiki/TMP102-Temperature-Sensor)
-- [What is RS‐485](https://github.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/wiki/What-is-RS%E2%80%90485)
+- [What is RS-485](https://github.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/wiki/What-is-RS-485)
 
 ## Firmware and libraries
 

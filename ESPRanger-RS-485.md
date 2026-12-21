@@ -1,6 +1,6 @@
-## [RS-485](https://ditronix.github.io/projects/espranger/What-is-RS%E2%80%90485.html)  Controller
+## [RS-485](https://ditronix.github.io/projects/espranger/What-is-RS-485.html)  Controller
 
-[](https://github.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/wiki/ESPRanger-RS%E2%80%90485/_edit#rs-485-controller)
+[](https://github.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/wiki/ESPRanger-RS-485/_edit#rs-485-controller)
 
 The  **ESPRanger**  uses a ChipAnalog CS485 device, which supports the following features:
 
@@ -16,7 +16,7 @@ The  **ESPRanger**  uses a ChipAnalog CS485 device, which supports the following
 
 ## RS-485 UART
 
-[](https://github.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/wiki/ESPRanger-RS%E2%80%90485/_edit#rs-485-uart)
+[](https://github.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/wiki/ESPRanger-RS-485/_edit#rs-485-uart)
 
 The ESP32-C6 chip has 2 UART controllers (also referred to as port), each featuring an identical set of registers to simplify programming and for more flexibility. One of these is used for RS-485 or Raspberry Pi header TXD/RXD. One is used for Type C Communications.
 
@@ -55,7 +55,7 @@ Full Duplex essentially means that data can pass simultaneously both to, and fro
 
 ## RS-485 Line Termination
 
-[](https://github.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/wiki/ESPRanger-RS%E2%80%90485/_edit#rs-485-line-termination)
+[](https://github.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/wiki/ESPRanger-RS-485/_edit#rs-485-line-termination)
 
 **Cable reflections**
 

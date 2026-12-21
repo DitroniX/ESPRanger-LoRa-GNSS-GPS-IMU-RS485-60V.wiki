@@ -27,7 +27,7 @@ No.  The board MCU and interfaces all run at 3V3.
 
 ## What voltage does the RS-485 Interface run at?
 
-The RS-485 UART is powered from 3V3.  The [RS-485 Interface](https://ditronix.github.io/projects/espuno-pi-zero/ESPuno-Pi-Zero-RS%E2%80%90485.html) itself, is capable of working with external devices from -7V to +12V.
+The RS-485 UART is powered from 3V3.  The [RS-485 Interface](https://ditronix.github.io/projects/espuno-pi-zero/ESPuno-Pi-Zero-RS-485.html) itself, is capable of working with external devices from -7V to +12V.
 
 ## What is the RS-485 Ground for?
 
@@ -74,13 +74,13 @@ The ESPRanger uses TWO Chip Selects which are /CE0 and /CS1.  These are GPIO14 (
 
 ## Is the RS-485 ESD and Transient Voltage Protected?
 
-The [RS-485 interface UART](https://ditronix.github.io/projects/espuno-pi-zero/ESPuno-Pi-Zero-RS%E2%80%90485.html) is protected up to ± 20 kV.
+The [RS-485 interface UART](https://ditronix.github.io/projects/espuno-pi-zero/ESPuno-Pi-Zero-RS-485.html) is protected up to ± 20 kV.
 
 It also has a secondary protection TVS (Transient Voltage Suppressor), connected directly across the A and B, to the Ground Connection.  This provides a current peak pulse protection of 17A at 10/1000us.
 
 ## Is the RS-485 Interface Short Circuit Protected?
 
-The [RS-485 interface](https://ditronix.github.io/projects/espuno-pi-zero/ESPuno-Pi-Zero-RS%E2%80%90485.html) UART provides Open, Short and Idle Bus Protection.
+The [RS-485 interface](https://ditronix.github.io/projects/espuno-pi-zero/ESPuno-Pi-Zero-RS-485.html) UART provides Open, Short and Idle Bus Protection.
 
 ## Can I Plug the USB into my computer and still power the ESPRanger from a higher voltage DC input?
 
