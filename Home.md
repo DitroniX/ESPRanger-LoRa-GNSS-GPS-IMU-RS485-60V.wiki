@@ -2,6 +2,12 @@
 
 Welcome to the ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V wiki!
 
+<!-- ditronix-guide-links -->
+## Find a guide
+
+[Code docs](https://docs.ditronix.net/code/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/) · [FAQ](https://docs.ditronix.net/projects/espranger/FAQ) · [Board devices](https://docs.ditronix.net/projects/espranger/Board-Devices-and-Functions) · [Discussions](https://github.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/discussions)
+<!-- /ditronix-guide-links -->
+
 ![ESPRanger Boards](https://github.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/blob/main/Datasheets%20and%20Information/ESPRanger%20SDK%20Boards.png)
 
 ![ESPRanger Overview](https://github.com/DitroniX/ESPRanger-LoRa-GNSS-GPS-IMU-RS485-60V/blob/main/Datasheets%20and%20Information/ESPRanger%20-%20Topology%20Overview.png?raw=true)
